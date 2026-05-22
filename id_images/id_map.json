@@ -1,0 +1,22 @@
+{
+  "@gaga": {
+    "user_id": "gaga",
+    "image": "gaga.png",
+    "label": "@gaga"
+  },
+  "@teng": {
+    "user_id": "teng",
+    "image": "teng.png",
+    "label": "@teng"
+  },
+  "@alex": {
+    "user_id": "alex",
+    "image": "alex.png",
+    "label": "@alex"
+  },
+  "@xyla": {
+    "user_id": "xyla",
+    "image": "xyla.png",
+    "label": "@xyla"
+  }
+}

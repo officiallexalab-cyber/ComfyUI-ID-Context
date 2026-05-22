@@ -7,3 +7,9 @@ id_images/
 *.jpeg
 *.webp
 *.bmp
+!id_images/
+!id_images/*.png
+!id_images/*.jpg
+!id_images/*.jpeg
+!id_images/*.webp
+!id_images/*.bmp
