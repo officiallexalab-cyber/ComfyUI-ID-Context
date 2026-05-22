@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+id_images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
