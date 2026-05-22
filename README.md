@@ -257,6 +257,19 @@ id_images/id_map.json
 
 所以只要文件存在，插件会自动读取。
 
+如果没有在 `ComfyUI/input/id_images` 找到对应目录或文件，节点也会自动 fallback 到插件目录里的：
+
+```text
+ComfyUI/custom_nodes/ComfyUI-ID-Context/id_images
+```
+
+因此从 GitHub clone 带有 `id_images` 的完整仓库后，也可以直接使用默认配置：
+
+```text
+id_image_dir: id_images
+id_map_file: id_images/id_map.json
+```
+
 ## id_map.json 示例
 
 最简单可以不写映射表，插件会把 `@gaga` 当成 `gaga` 去找：
