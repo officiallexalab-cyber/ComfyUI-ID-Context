@@ -170,7 +170,10 @@ def _resolve_file_path(value: str) -> Path:
     path = Path(os.path.expanduser(text))
     if path.is_absolute():
         return path
-    return _input_directory() / path
+    input_path = _input_directory() / path
+    if input_path.exists():
+        return input_path
+    return _plugin_directory() / path
 
 
 def _load_id_map(raw_json: str = "", file_path: str = "") -> Dict[str, Dict[str, str]]:
@@ -267,6 +270,10 @@ def _input_directory() -> Path:
     return Path.cwd()
 
 
+def _plugin_directory() -> Path:
+    return Path(__file__).resolve().parent
+
+
 def _resolve_directory(value: str) -> Path:
     text = str(value or "").strip()
     if not text:
@@ -274,7 +281,10 @@ def _resolve_directory(value: str) -> Path:
     path = Path(os.path.expanduser(text))
     if path.is_absolute():
         return path
-    return _input_directory() / path
+    input_path = _input_directory() / path
+    if input_path.exists():
+        return input_path
+    return _plugin_directory() / path
 
 
 def _candidate_paths(
